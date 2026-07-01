@@ -1,0 +1,27 @@
+﻿  Building 'DirectoryMonitor' with toolset 'WindowsKernelModeDriver10.0' and the 'Universal' target platform.
+  Stamping x64\Release\DirectoryMonitor.inf
+  Stamping [Version] section with DriverVer=07/01/2026,13.41.59.110
+  DirectoryMonitor.cpp
+  DirectoryMonitor.vcxproj -> C:\malware-development\cpp_execices\driver\minifilter\DirectoryMonitor\x64\Release\DirectoryMonitor.sys
+  Done Adding Additional Store
+  Successfully signed: C:\malware-development\cpp_execices\driver\minifilter\DirectoryMonitor\x64\Release\DirectoryMonitor.sys
+  
+  Driver is 'Universal'.
+  ........................
+  Signability test complete.
+  
+  Errors:
+  None
+  
+  Warnings:
+  None
+  
+  Catalog generation complete.
+  C:\malware-development\cpp_execices\driver\minifilter\DirectoryMonitor\x64\Release\DirectoryMonitor\directorymonitor.cat
+  Set catalog attribute.
+  WdkVersion: 10.0.28000.0
+  Set catalog attribute.
+  WdkAssemblyVersion: 10.0.28000.1839
+  Done Adding Additional Store
+  Successfully signed: C:\malware-development\cpp_execices\driver\minifilter\DirectoryMonitor\x64\Release\DirectoryMonitor\directorymonitor.cat
+  
